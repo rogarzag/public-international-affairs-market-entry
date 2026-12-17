@@ -13,7 +13,7 @@
 
 This framework helps an organization decide whether to pursue a new market and how it might enter: serve customers from the home market, work with a local partner, or establish a local operation. It separates evaluating market viability from choosing an entry model.
 
-![Executive presentation cover: Public & International Affairs for Market Entry](docs/cover.jpg)
+![Public & International Affairs for Market Entry: assess feasibility, take institutional action, and compare entry options](docs/cover.svg)
 
 ## Project Scope
 
